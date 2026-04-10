@@ -1,0 +1,13 @@
+def agrupar(productos):
+    dic = {}
+    for producto, categoria in productos:
+        dic.setdefault(categoria, []).append(producto)
+    return dic
+
+lista = [
+("manzana","fruta"),
+("pera","fruta"),
+("zanahoria","verdura")
+]
+
+print(agrupar(lista))

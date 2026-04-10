@@ -1,0 +1,12 @@
+temperaturas = {
+    "Bogotá":[18,20,17,19,21,16,22],
+    "Cali":[30,31,29,32,33,30,34]
+}
+
+def extremos_temp(datos):
+    todas = []
+    for ciudad in datos:
+        todas += datos[ciudad]
+    return max(todas), min(todas)
+
+print(extremos_temp(temperaturas))

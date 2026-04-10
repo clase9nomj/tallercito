@@ -1,0 +1,8 @@
+def frecuencia_palabras(lista):
+    dic = {}
+    for palabra in lista:
+        dic[palabra] = dic.get(palabra, 0) + 1
+    return dic
+
+palabras = ["hola","adios","hola","hola","adios"]
+print(frecuencia_palabras(palabras))

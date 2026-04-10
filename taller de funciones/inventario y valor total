@@ -1,0 +1,12 @@
+inventario = [
+    {"nombre":"Laptop","precio":2000,"cantidad":3},
+    {"nombre":"Mouse","precio":50,"cantidad":10}
+]
+
+def valor_total(inventario):
+    total = 0
+    for producto in inventario:
+        total += producto["precio"] * producto["cantidad"]
+    return total
+
+print(valor_total(inventario))

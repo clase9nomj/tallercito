@@ -1,0 +1,20 @@
+def contar_votos(candidatos, votos):
+    conteo = {c:0 for c in candidatos}
+    invalidos = 0
+    
+    for voto in votos:
+        if voto in conteo:
+            conteo[voto] += 1
+        else:
+            invalidos += 1
+    
+    total = sum(conteo.values())
+    ganador = max(conteo, key=conteo.get)
+    porcentaje = (conteo[ganador] / total) * 100
+    
+    return conteo, invalidos, ganador, porcentaje
+
+candidatos = ["Ana","Luis","Carlos"]
+votos = ["Ana","Luis","Ana","Pedro","Carlos","Ana"]
+
+print(contar_votos(candidatos, votos))

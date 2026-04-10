@@ -1,0 +1,8 @@
+def analizar_notas(notas):
+    promedio = sum(notas) / len(notas)
+    nota_alta = max(notas)
+    nota_baja = min(notas)
+    return promedio, nota_alta, nota_baja
+
+notas = [3.5, 4.2, 2.8, 4.8, 3.9]
+print(analizar_notas(notas))

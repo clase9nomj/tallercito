@@ -1,0 +1,17 @@
+carrito = []
+
+def agregar_producto(nombre, precio):
+    carrito.append((nombre, precio))
+
+def aplicar_descuento(total, descuento):
+    return total * (1 - descuento)
+
+def total_pagar():
+    total = sum(precio for nombre, precio in carrito)
+    return total
+
+agregar_producto("Camisa",50)
+agregar_producto("Pantalón",80)
+
+total = total_pagar()
+print(aplicar_descuento(total,0.1))

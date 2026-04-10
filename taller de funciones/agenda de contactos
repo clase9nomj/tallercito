@@ -1,0 +1,14 @@
+agenda = {}
+
+def agregar_contacto(nombre, telefono):
+    agenda[nombre] = telefono
+
+def buscar_contacto(nombre):
+    return agenda.get(nombre, "No encontrado")
+
+def eliminar_contacto(nombre):
+    agenda.pop(nombre, None)
+
+agregar_contacto("Juan", "12345")
+print(buscar_contacto("Juan"))
+eliminar_contacto("Juan")

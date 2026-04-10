@@ -1,0 +1,17 @@
+rangos = (
+    (4.5,"A"),
+    (4.0,"B"),
+    (3.0,"C"),
+    (2.0,"D"),
+    (0,"F")
+)
+
+def convertir_nota(nota):
+    for limite, letra in rangos:
+        if nota >= limite:
+            return letra
+
+estudiantes = {"Ana":4.7,"Luis":3.8,"Carlos":2.5}
+
+for nombre, nota in estudiantes.items():
+    print(nombre, convertir_nota(nota))
